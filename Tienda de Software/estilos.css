@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    background: #eeeeee;
+    text-align: center;
+    padding: 20px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    background: #2869a6;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+.tarjeta {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 260px;
+    border-radius: 8px;
+}

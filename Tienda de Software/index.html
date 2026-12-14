@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Software</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Tienda de Software</h1>
+
+    <form id="formulario">
+        <input id="nombre" type="text" placeholder="Nombre de la aplicación" required>
+        <input id="desarrollador" type="text" placeholder="Desarrollador" required>
+        <input id="tamano" type="number" placeholder="Tamaño en MB" min="1" required>
+        <textarea id="caracteristicas" placeholder="Características"></textarea>
+        <button type="submit">Agregar aplicación</button>
+    </form>
+
+    <button id="contar">Contar instaladas</button>
+    <h2 id="resultado">Aplicaciones instaladas: 0</h2>
+
+    <div id="lista"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+TIENDA DE SOFTWARE - COLOQUIO
+
+Archivos:
+- index.html: estructura de la página.
+- estilos.css: diseño.
+- script.js: funciones con JavaScript.
+
+Cómo abrir:
+1. Descomprimí el ZIP.
+2. Abrí la carpeta en Visual Studio Code.
+3. Abrí index.html en el navegador.
+
+Nota: La consigna dice JavaScript (no Java). Este proyecto usa solamente HTML, CSS y JavaScript.
